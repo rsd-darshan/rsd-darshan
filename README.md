@@ -34,21 +34,20 @@ Self-regulating continual learning framework that expands model capacity only wh
 
 ---
 
-## Open Source Contributions
-
-- **Google Syzkaller** — Improved kernel fuzzing vulnerability classification
-- **Anthropic Buffa** — Built YAML serialization library (23 tests, production-ready)
-- **NVIDIA infra-controller** — Optimized enterprise infrastructure health monitoring
-- **Unsloth AI** — Fixed XSS security vulnerability
-- **NVIDIA aicr** — Built recipe list CLI tool for catalog discovery
-
-*[Full list of 13 merged PRs across Google, NVIDIA, Anthropic, Microsoft, and others]*
-
----
-
 ## Archived Projects
 
-Early-stage projects from high school: LinkU, FieldSense prototypes, FunFusion, and various learning experiments. All archived but available in repo history.
+Early-stage projects and learning experiments:
+
+- **LinkU** — Student-to-mentor platform for college admissions
+- **FunFusion** — 30 mini-games collection (2MB)
+- **MeroKitab** — Used books marketplace
+- **GharBari** — Grocery e-commerce platform
+- **RoutRover** — Real-time bus tracking system
+- **MediaScout** — Stock photos and videos finder
+- **AlgoLearn** — CS education platform
+- **RepoExplorer** — GitHub repository search tool
+- **Template-Explorer** — Website template browser
+- **RepoGenie** — AI-powered project setup assistant
 
 ---
 

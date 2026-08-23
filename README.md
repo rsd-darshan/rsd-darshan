@@ -7,7 +7,7 @@ I build practical products with AI/ML, full-stack web development, and developer
 ## Active Projects
 
 ### [ARIA — Adaptive Recurrent Intelligence Architecture](https://github.com/rsd-darshan/ARIA)
-A novel continual learning architecture that addresses catastrophic forgetting through dynamic adaptive mechanisms. The system achieves 98.5% accuracy on Split-MNIST with only 0.86% forgetting rate, significantly outperforming existing methods. Core innovations include dynamic head splitting that creates task-specific pathways for efficient specialization, plasticity-gated mechanisms to intelligently regulate learning at both architectural and parameter levels, and selective slow-pathway consolidation that preserves critical knowledge while preventing interference. Validated with comprehensive multi-seed benchmarking and detailed ablation studies to isolate the contribution of each component. Full research paper and reproducible implementation available.
+A novel continual learning architecture that addresses catastrophic forgetting through dynamic adaptive mechanisms. The system achieves 98.5% accuracy on Split-MNIST with only 0.86% forgetting rate, significantly outperforming EWC (developed by DeepMind, Google). Validated with comprehensive multi-seed benchmarking and detailed ablation studies to isolate the contribution of each component. Full research paper and reproducible implementation available.
 
 **Tech:** Python, PyTorch | **Status:** Research prototype with full paper
 
@@ -21,7 +21,7 @@ A cross-platform AI sidebar that operates continuously in the background, provid
 ---
 
 ### [FieldSense](https://github.com/rsd-darshan/FieldSense)
-An intelligent agricultural decision-support platform that leverages machine learning to optimize farming outcomes at scale. Provides data-driven crop recommendations based on soil conditions, weather patterns, and historical yield data. Implements fertilizer optimization algorithms that reduce costs while maintaining productivity. Includes computer vision-based leaf disease detection for early intervention and disease management. Exposes all capabilities through a production-ready REST API with explainable AI outputs showing the reasoning behind recommendations, complete audit trail for regulatory compliance, and persistent history tracking for continuous improvement. Currently deployed with live demonstrations.
+An intelligent agricultural decision-support platform that leverages machine learning to optimize farming outcomes at scale. Features include **data-driven crop recommendations** based on soil conditions, weather patterns, and historical yield data, **fertilizer optimization algorithms** that reduce costs while maintaining productivity, and **computer vision-based leaf disease detection** for early intervention and disease management. Exposes all capabilities through a production-ready REST API with **explainable AI outputs** showing the reasoning behind recommendations, **complete audit trail** for regulatory compliance, and **persistent history tracking** for continuous improvement. Currently deployed with live demonstrations.
 
 **Tech:** Flask, scikit-learn, PyTorch, ONNX | **Status:** Live demo deployed
 

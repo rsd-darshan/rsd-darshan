@@ -34,55 +34,20 @@ Self-regulating continual learning framework that expands model capacity only wh
 
 ---
 
-## Archived Projects
+## Projects I built in high school
 
-### [LinkU](https://github.com/rsd-darshan/LinkU)
-Student-to-mentor platform connecting college students with experienced mentors for admissions guidance and career mentorship.
+- **LinkU** — Tried to fix college admissions chaos by connecting students with real mentors instead of Reddit threads
+- **FunFusion** — Made 30 games that fit in 2MB because why not
+- **MeroKitab** — Built a marketplace for buying/selling used books (Nepal focus)
+- **GharBari** — Online grocery store for Nepal, tried to make affordable shopping easier
+- **RoutRover** — Real-time bus tracking so people knew when their bus was actually coming
+- **MediaScout** — Just a tool to find free stock photos and videos without paying
+- **AlgoLearn** — Thought I could teach computer science better than tutorials out there
+- **RepoExplorer** — Wanted an easier way to find GitHub repos with actual filters
+- **Template-Explorer** — Browser for website templates, basically that's it
+- **RepoGenie** — AI helper to set up and optimize projects (probably overly ambitious)
 
----
-
-### [FunFusion](https://github.com/rsd-darshan/FunFusion)
-Compact game collection featuring 30 mini-games in 2MB — puzzles, action challenges, and interactive experiences.
-
----
-
-### [MeroKitab](https://github.com/rsd-darshan/merokitab)
-Buy and sell used books marketplace connecting readers and sellers.
-
----
-
-### [GharBari](https://github.com/rsd-darshan/GharBari)
-Online grocery and household essentials e-commerce platform for affordable shopping.
-
----
-
-### [RoutRover](https://github.com/rsd-darshan/BusTracking)
-Real-time bus tracking system providing live location updates and estimated arrival times for passenger safety and convenience.
-
----
-
-### [MediaScout](https://github.com/rsd-darshan/MediaScout)
-Platform to discover, explore, and download free stock photos and videos for creative projects.
-
----
-
-### [AlgoLearn](https://github.com/rsd-darshan/AlgoLearn)
-Beginner-friendly CS education platform with tutorials and coding exercises for learning computer science fundamentals.
-
----
-
-### [RepoExplorer](https://github.com/rsd-darshan/RepoExplorer)
-GitHub repository finder with advanced search filters to discover relevant and popular projects.
-
----
-
-### [Template-Explorer](https://github.com/rsd-darshan/Template-Explorer)
-Tool to browse, filter, preview, and download website templates from GitHub.
-
----
-
-### [RepoGenie](https://github.com/rsd-darshan/RepoGenie)
-AI-powered project setup assistant that automates repository cloning, installation, and optimization.
+All archived now, but they taught me how to actually build things.
 
 ---
 

@@ -36,16 +36,16 @@ Self-regulating continual learning framework that expands model capacity only wh
 
 ## Projects I built in high school
 
-- **LinkU** — Tried to fix college admissions chaos by connecting students with real mentors instead of Reddit threads
-- **FunFusion** — Made 30 games that fit in 2MB because why not
-- **MeroKitab** — Built a marketplace for buying/selling used books (Nepal focus)
-- **GharBari** — Online grocery store for Nepal, tried to make affordable shopping easier
-- **RoutRover** — Real-time bus tracking so people knew when their bus was actually coming
-- **MediaScout** — Just a tool to find free stock photos and videos without paying
-- **AlgoLearn** — Thought I could teach computer science better than tutorials out there
-- **RepoExplorer** — Wanted an easier way to find GitHub repos with actual filters
-- **Template-Explorer** — Browser for website templates, basically that's it
-- **RepoGenie** — AI helper to set up and optimize projects (probably overly ambitious)
+- **[LinkU](https://github.com/rsd-darshan/LinkU)** — Tried to fix college admissions chaos by connecting students with real mentors instead of Reddit threads
+- **[FunFusion](https://github.com/rsd-darshan/FunFusion)** — Made 30 games that fit in 2MB because why not
+- **[MeroKitab](https://github.com/rsd-darshan/merokitab)** — Built a marketplace for buying/selling used books (Nepal focus)
+- **[GharBari](https://github.com/rsd-darshan/GharBari)** — Online grocery store for Nepal, tried to make affordable shopping easier
+- **[RoutRover](https://github.com/rsd-darshan/BusTracking)** — Real-time bus tracking so people knew when their bus was actually coming
+- **[MediaScout](https://github.com/rsd-darshan/MediaScout)** — Just a tool to find free stock photos and videos without paying
+- **[AlgoLearn](https://github.com/rsd-darshan/AlgoLearn)** — Thought I could teach computer science better than tutorials out there
+- **[RepoExplorer](https://github.com/rsd-darshan/RepoExplorer)** — Wanted an easier way to find GitHub repos with actual filters
+- **[Template-Explorer](https://github.com/rsd-darshan/Template-Explorer)** — Browser for website templates, basically that's it
+- **[RepoGenie](https://github.com/rsd-darshan/RepoGenie)** — AI helper to set up and optimize projects (probably overly ambitious)
 
 All archived now, but they taught me how to actually build things.
 

@@ -1,20 +1,8 @@
-# Darshan Poudel 👋
+# Darshan Poudel
 
-I build practical products with **AI/ML**, **full-stack web development**, and **developer-focused tools**.  
-My work focuses on high-impact, real-world use cases in education, agriculture, productivity, and digital platforms.
-Founder of [CogVexa](https://cogvexa.vercel.app/) - research-grounded AI built into real products.
+I build practical products with AI/ML, full-stack web development, and developer-focused tools.
 
-## What I Build
-
-- **AI-powered systems** for recommendation, prediction, and decision support
-- **Web apps** that solve practical problems with clean UX
-- **Developer tools** that improve workflow and project setup speed
-
-## Featured OSS Contribution
-
-- **Keras (AI framework):** [Fix malformed class-config deserialization error](https://github.com/keras-team/keras/pull/22778)
-  - Added a targeted bug fix in `deserialize_keras_object` and a regression test to prevent internal `AttributeError` leaks.
-  - Passed full cross-backend CI matrix (TensorFlow, JAX, Torch, NumPy, OpenVINO) and project contributor checks.
+---
 
 ## Active Projects
 
@@ -46,32 +34,23 @@ A self-regulating continual learning framework that autonomously expands neural 
 
 ---
 
-## Other Projects
+## Projects I built in high school
 
-- [LinkU](https://github.com/rsd-darshan/LinkU) - Student-to-mentor platform connecting college students with advisors for college admissions guidance.
-- [AlgoLearn](https://github.com/rsd-darshan/AlgoLearn) - Beginner-friendly CS learning platform with simple, structured explanations and exercises.
-- [GharBari](https://github.com/rsd-darshan/GharBari) - Grocery and household e-commerce platform built for accessibility and affordability in Nepal.
-- [merokitab](https://github.com/rsd-darshan/merokitab) - Marketplace platform for buying and selling used books.
-- [FunFusion](https://github.com/rsd-darshan/FunFusion) - 30 mini-games packed into 2MB for fun and optimization exploration.
-- [RepoGenie](https://github.com/rsd-darshan/RepoGenie) - AI-powered repo setup assistant.
-- [RepoExplorer](https://github.com/rsd-darshan/RepoExplorer) - GitHub repository discovery with advanced filtering.
-- [Template-Explorer](https://github.com/rsd-darshan/Template-Explorer) - Browse, preview, and download website templates.
-- [MediaScout](https://github.com/rsd-darshan/MediaScout) - Discover and download free stock media.
-- [BusTracking](https://github.com/rsd-darshan/BusTracking) - Real-time bus tracking with ETA support.
+- **[LinkU](https://github.com/rsd-darshan/LinkU)** — Tried to fix college admissions chaos by connecting students with real mentors instead of Reddit threads
+- **[FunFusion](https://github.com/rsd-darshan/FunFusion)** — Made 30 games that fit in 2MB because why not
+- **[MeroKitab](https://github.com/rsd-darshan/merokitab)** — Built a marketplace for buying/selling used books (Nepal focus)
+- **[GharBari](https://github.com/rsd-darshan/GharBari)** — Online grocery store for Nepal, tried to make affordable shopping easier
+- **[RoutRover](https://github.com/rsd-darshan/BusTracking)** — Real-time bus tracking so people knew when their bus was actually coming
+- **[MediaScout](https://github.com/rsd-darshan/MediaScout)** — Just a tool to find free stock photos and videos without paying
+- **[AlgoLearn](https://github.com/rsd-darshan/AlgoLearn)** — Thought I could teach computer science better than tutorials out there
+- **[RepoExplorer](https://github.com/rsd-darshan/RepoExplorer)** — Wanted an easier way to find GitHub repos with actual filters
+- **[Template-Explorer](https://github.com/rsd-darshan/Template-Explorer)** — Browser for website templates, basically that's it
+- **[RepoGenie](https://github.com/rsd-darshan/RepoGenie)** — AI helper to set up and optimize projects (probably overly ambitious)
 
-## Tech Stack
-
-- **Languages:** Python, JavaScript, PHP, HTML, CSS
-- **AI/ML:** TensorFlow, scikit-learn
-- **Frontend:** React
-- **Backend:** Node.js
-- **Tooling:** Git, Docker, VS Code
-
-## Contact
-
-- **Email:** [poudeldarshan44@gmail.com](mailto:poudeldarshan44@gmail.com)
-- **LinkedIn:** [linkedin.com/in/poudeldarshan](https://www.linkedin.com/in/poudeldarshan/)
+All archived now, but they taught me how to actually build things.
 
 ---
 
-If you are interested in collaborating, feel free to connect.
+## Contact
+
+📧 poudeldarshan44@gmail.com | 🔗 [github.com/rsd-darshan](https://github.com/rsd-darshan) | 🌐 [darshanpoudel.netlify.app](https://darshanpoudel.netlify.app/)

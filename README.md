@@ -16,21 +16,43 @@ Founder of [CogVexa](https://cogvexa.vercel.app/) - research-grounded AI built i
   - Added a targeted bug fix in `deserialize_keras_object` and a regression test to prevent internal `AttributeError` leaks.
   - Passed full cross-backend CI matrix (TensorFlow, JAX, Torch, NumPy, OpenVINO) and project contributor checks.
 
-## Featured Repositories
+## Active Projects
 
-- [NCG](https://github.com/rsd-darshan/NCG) - Novelty-triggered Capacity Growth for self-regulating continual learning.
-- [FieldSense](https://github.com/rsd-darshan/FieldSense) - Agricultural ML decision support for crop/fertilizer recommendations, heuristic intelligence, and optional leaf disease screening.
-- [LinkU](https://github.com/rsd-darshan/LinkU) - Project for building and sharing useful links and resources.
+### [ARIA — Adaptive Recurrent Intelligence Architecture](https://github.com/rsd-darshan/ARIA)
+A novel continual learning architecture that addresses catastrophic forgetting through dynamic adaptive mechanisms. The system achieves 98.5% accuracy on Split-MNIST with only 0.86% forgetting rate, significantly outperforming existing methods. Core innovations include dynamic head splitting that creates task-specific pathways for efficient specialization, plasticity-gated mechanisms to intelligently regulate learning at both architectural and parameter levels, and selective slow-pathway consolidation that preserves critical knowledge while preventing interference. Validated with comprehensive multi-seed benchmarking and detailed ablation studies to isolate the contribution of each component. Full research paper and reproducible implementation available.
 
-## Additional Projects
+**Tech:** Python, PyTorch | **Status:** Research prototype with full paper
 
+---
+
+### [DuckAI](https://github.com/rsd-darshan/DuckAI)
+A cross-platform AI sidebar that operates continuously in the background, providing real-time contextual assistance by analyzing your current screen and work context. Built with Electron for seamless desktop integration, React for a responsive and intuitive interface, and FastAPI backend for intelligent processing. The system seamlessly understands the application, document, or task you're currently working on, enabling context-aware suggestions, content summaries, and intelligent assistance without requiring manual input or application switching. Perfect for developers, writers, researchers, and knowledge workers who need always-on contextual support while maintaining workflow continuity.
+
+**Tech:** Python, Electron, React, FastAPI | **Status:** Active development
+
+---
+
+### [FieldSense](https://github.com/rsd-darshan/FieldSense)
+An intelligent agricultural decision-support platform that leverages machine learning to optimize farming outcomes at scale. Provides data-driven crop recommendations based on soil conditions, weather patterns, and historical yield data. Implements fertilizer optimization algorithms that reduce costs while maintaining productivity. Includes computer vision-based leaf disease detection for early intervention and disease management. Exposes all capabilities through a production-ready REST API with explainable AI outputs showing the reasoning behind recommendations, complete audit trail for regulatory compliance, and persistent history tracking for continuous improvement. Currently deployed with live demonstrations.
+
+**Tech:** Flask, scikit-learn, PyTorch, ONNX | **Status:** Live demo deployed
+
+---
+
+### [NCG — Novelty-triggered Capacity Growth](https://github.com/rsd-darshan/NCG)
+A self-regulating continual learning framework that autonomously expands neural network capacity only when necessary, preventing both catastrophic forgetting and unnecessary over-parameterization. Uses novelty detection signals to identify when existing model capacity is insufficient for new tasks. Employs learnable meta-parameters to dynamically control capacity growth. Integrates gated knowledge memory mechanisms to selectively consolidate and retrieve learned information. Particularly effective for scenarios with streaming data and non-stationary task distributions. Includes research-grade implementation with full reproducibility and comprehensive benchmarking.
+
+**Tech:** Python, PyTorch | **Status:** Research implementation
+
+---
+
+## Other Projects
+
+- [LinkU](https://github.com/rsd-darshan/LinkU) - Student-to-mentor platform connecting college students with advisors for college admissions guidance.
 - [AlgoLearn](https://github.com/rsd-darshan/AlgoLearn) - Beginner-friendly CS learning platform with simple, structured explanations and exercises.
 - [GharBari](https://github.com/rsd-darshan/GharBari) - Grocery and household e-commerce platform built for accessibility and affordability in Nepal.
 - [merokitab](https://github.com/rsd-darshan/merokitab) - Marketplace platform for buying and selling used books.
-- [AetherRSD](https://aetherrsd.netlify.app/) - AI tools project focused on practical assistance and experimentation.
-- [FunFusion-1](https://funnfusion.netlify.app/) - Lightweight mini-game collection built for fun in a compact package.
-- [FunFusion-2](https://funfusion-2.netlify.app/) - Expanded sequel with 30 mini-games in around 2MB, focused on variety and accessibility.
-- [FunFusion (repo)](https://github.com/rsd-darshan/FunFusion) - Source repository for the FunFusion project line.
+- [FunFusion](https://github.com/rsd-darshan/FunFusion) - 30 mini-games packed into 2MB for fun and optimization exploration.
 - [RepoGenie](https://github.com/rsd-darshan/RepoGenie) - AI-powered repo setup assistant.
 - [RepoExplorer](https://github.com/rsd-darshan/RepoExplorer) - GitHub repository discovery with advanced filtering.
 - [Template-Explorer](https://github.com/rsd-darshan/Template-Explorer) - Browse, preview, and download website templates.

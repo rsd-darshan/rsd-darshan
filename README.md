@@ -7,7 +7,7 @@ I build practical products with AI/ML, full-stack web development, and developer
 ## Active Projects
 
 ### [ARIA — Adaptive Recurrent Intelligence Architecture](https://github.com/rsd-darshan/ARIA)
-A novel continual learning architecture that addresses catastrophic forgetting through dynamic adaptive mechanisms. The system achieves 98.5% accuracy on Split-MNIST with only 0.86% forgetting rate, significantly outperforming EWC (developed by DeepMind, Google). Validated with comprehensive multi-seed benchmarking and detailed ablation studies to isolate the contribution of each component. Full research paper and reproducible implementation available.
+A continual learning architecture that solves catastrophic forgetting — where AI models forget previously learned knowledge when learning new tasks. ARIA achieves 98.50% accuracy with 0.86% forgetting on Split-MNIST, outperforming EWC (from DeepMind/Google) which has 97.35% accuracy and 2.29% forgetting — delivering 62% less forgetting and 1.15 points higher accuracy. The system combines morphogenic attention, plasticity-gated MLPs, architecture genome vectors, cognitive budget allocation, and slow-pathway consolidation. Fully reproducible with comprehensive benchmarking and ablation studies.
 
 **Tech:** Python, PyTorch | **Status:** Research prototype with full paper
 

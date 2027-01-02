@@ -1,13 +1,13 @@
 # Darshan Poudel
 
-I build backend software and AI systems. My work includes a production FastAPI backend at Zeno Enterprises and merged open source contributions to [Syzkaller](https://github.com/google/syzkaller/pull/7666), [Buffa](https://github.com/anthropics/buffa/pull/251), and [infra-controller](https://github.com/dsx-ai-factory/infra-controller/pull/2284). [Portfolio and resume](https://darshanpoudel.vercel.app/)
+I build practical products with AI/ML, full-stack web development, and developer-focused tools.
 
 ---
 
 ## Active Projects
 
 ### [ARIA](https://github.com/rsd-darshan/ARIA)
-Developed an approach to reduce catastrophic forgetting, outperforming EWC, a method proposed by Google DeepMind researchers. Achieves 98.50% accuracy with 0.86% forgetting on Split-MNIST, outperforming EWC (97.35%, 2.29%) by 62% less forgetting and 1.15 points accuracy. Combines morphogenic attention, plasticity-gated MLPs, architecture genome vectors, cognitive budget allocation, and slow-pathway consolidation for dynamic capacity allocation.
+Adaptive Recurrent Intelligence Architecture for continual learning. Achieves 98.50% accuracy with 0.86% forgetting on Split-MNIST, outperforming EWC (97.35%, 2.29% forgetting) by 62% less forgetting and 1.15 points higher accuracy. Combines morphogenic attention, plasticity-gated MLPs, architecture genome vectors, cognitive budget allocation, and slow-pathway consolidation. Fully reproducible with comprehensive benchmarking and ablation studies.
 
 **Tech:** Python, PyTorch | **Status:** Research prototype with full paper
 
@@ -53,4 +53,4 @@ All archived now, but they taught me how to actually build things.
 
 ## Contact
 
-📧 poudeldarshan44@gmail.com | 🔗 [github.com/rsd-darshan](https://github.com/rsd-darshan) | 🌐 [darshanpoudel.vercel.app](https://darshanpoudel.vercel.app/)
+📧 poudeldarshan44@gmail.com | 🔗 [github.com/rsd-darshan](https://github.com/rsd-darshan) | 🌐 [darshanpoudel.netlify.app](https://darshanpoudel.netlify.app/)
